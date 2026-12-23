@@ -7,13 +7,13 @@
     },
     {
         "Id": "kommandant",
-        "Funktion": ["Stellv. Kommandant"],
+        "Funktion": ["Stellv. Kommandant", "1. Jugendbeauftragter"],
         "Name": "Lukas Schindler",
         "Bild": ""
     },
     {
         "Id": "kommandant",
-        "Funktion": ["Stellv. Kommandant", "1. Gerätewart", "1. Jugendbeauftragter"],
+        "Funktion": ["Stellv. Kommandant", "1. Gerätewart"],
         "Name": "Gabriel Böhm",
         "Bild": ""
     },

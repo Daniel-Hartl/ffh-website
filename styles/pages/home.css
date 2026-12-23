@@ -52,6 +52,11 @@
     justify-content: center;
 }
 
+.seealso a {
+    width: 100%;
+    height: 100%;
+}
+
 .seealso :hover {
     background-color: lightgray;
 }
@@ -67,8 +72,7 @@
 }
 
 .seealso img {
-    width: 80%;
-    height: 80%;
+    width: 90%;
     margin: 10% auto;
     margin-bottom: 0;
     object-fit: cover;
@@ -106,6 +110,11 @@
     .seealso {
         width: 80vw;
     }
+    .seealso img {
+    margin: 10% auto;
+    margin-bottom: 0;
+    object-fit: contain;
+}
 
     .seealso-container {
         display: inline-block;
